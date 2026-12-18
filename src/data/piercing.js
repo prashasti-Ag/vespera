@@ -1,0 +1,25 @@
+export const PIERC = [
+  ['Helix', 'Ear', '16g (1.2mm)', '3–6 months', 45, 'Upper ear cartilage, ideal for stacking.'],
+  ['Industrial', 'Ear', '14g (1.6mm)', '6–12 months', 65, 'Two points joined by one long barbell.'],
+  ['Daith', 'Ear', '16g (1.2mm)', '6–9 months', 55, 'Inner cartilage fold; anatomy dependent.'],
+  ['Lobe', 'Ear', '18g (1mm)', '6–8 weeks', 30, 'The classic. Easily stretched later.'],
+  ['Septum', 'Nose', '16g (1.2mm)', '2–4 months', 55, 'Through the sweet spot; can be flipped up.'],
+  ['Nostril', 'Nose', '20g (0.8mm)', '4–6 months', 40, 'Small stud or hoop, side placement.'],
+  ['Labret', 'Lip', '16g (1.2mm)', '2–3 months', 50, 'Centred below the lower lip.'],
+  ['Eyebrow', 'Brow', '16g (1.2mm)', '2–3 months', 45, 'Vertical through the brow ridge.'],
+  ['Navel', 'Body', '14g (1.6mm)', '6–12 months', 50, 'Top rim of the navel; anatomy dependent.'],
+].map((p) => ({ name: p[0], place: p[1], gauge: p[2], heal: p[3], fee: p[4], note: p[5] }));
+export const JEW = [
+  ['Brass Moon Labret', 'Labret', 'Solid Gold', 'Brass / Gold', ['Lip', 'Ear'], 38],
+  ['Obsidian Labret', 'Labret', 'Implant-Grade Titanium', 'Obsidian', ['Lip', 'Ear'], 24],
+  ['Silver Hinged Clicker', 'Clickers', 'Surgical Steel', 'Silver', ['Nose', 'Ear'], 28],
+  ['Gold Thorn Clicker', 'Clickers', 'Solid Gold', 'Brass / Gold', ['Ear', 'Nose'], 95],
+  ['Titanium Industrial Bar', 'Barbells', 'Implant-Grade Titanium', 'Silver', ['Ear'], 32],
+  ['Obsidian Barbell', 'Barbells', 'Implant-Grade Titanium', 'Obsidian', ['Brow', 'Body'], 30],
+  ['Steel Captive Ring', 'Captive Rings', 'Surgical Steel', 'Silver', ['Nose', 'Ear', 'Brow'], 18],
+  ['Gold Septum Ring', 'Captive Rings', 'Solid Gold', 'Brass / Gold', ['Nose'], 110],
+  ['Tiny Opal Stud', 'Studs', 'Implant-Grade Titanium', 'Silver', ['Nose', 'Ear'], 22],
+  ['Brass Rosette Stud', 'Studs', 'Solid Gold', 'Brass / Gold', ['Ear'], 70],
+  ['Brass Tunnel', 'Tunnels', 'Surgical Steel', 'Brass / Gold', ['Ear'], 42],
+  ['Obsidian Tunnel', 'Tunnels', 'Implant-Grade Titanium', 'Obsidian', ['Ear'], 48],
+].map((j) => ({ name: j[0], type: j[1], mat: j[2], fin: j[3], pl: j[4], price: j[5] }));
